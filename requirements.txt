@@ -1,0 +1,6 @@
+numpy
+matplotlib
+scipy
+librosa
+jupyter
+ipykernel
